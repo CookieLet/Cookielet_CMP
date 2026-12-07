@@ -17,10 +17,10 @@ ___INFO___
     "TAG_MANAGEMENT",
     "UTILITY"
   ],
-  "displayName": "Cookielet CMP",
+  "displayName": "CookieLet CMP",
   "brand": {
     "id": "brand_dummy",
-    "displayName": "Cookielet CMP",
+    "displayName": "CookieLet CMP",
     "thumbnail": "data:image/png;base64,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\u003d\u003d"
   },
   "description": "Sets Google Consent Mode v2 defaults by region, restores returning visitors\u0027 saved choices, and loads the Cookielet consent banner. Guide: cookielet.com/documentation/google-tag-manager",
@@ -215,7 +215,7 @@ ___TEMPLATE_PARAMETERS___
         "displayName": "Wait For Time",
         "simpleValueType": true,
         "help": "Milliseconds that Google tags wait for the visitor\u0027s consent choice before firing. Set to 0 to disable waiting. Recommended: 500-2000.",
-        "defaultValue": 2000,
+        "defaultValue": 500,
         "valueValidators": [
           {
             "type": "NON_NEGATIVE_NUMBER"
@@ -730,7 +730,7 @@ scenarios:
       security_storage: 'granted',
       ad_user_data: 'denied',
       ad_personalization: 'denied',
-      wait_for_update: 2000
+      wait_for_update: 500
     });
     assertApi('injectScript').wasCalled();
     assertApi('gtmOnSuccess').wasCalled();
@@ -786,7 +786,7 @@ scenarios:
     runCode(mockData);
 
     assertApi('updateConsentState').wasNotCalled();
-- name: Untest 5
+- name: test 5
   code: |-
     mock('injectScript', function (url, onSuccess, onFailure) {
       onFailure();
@@ -800,12 +800,12 @@ setup: |-
   const mockData = {
     accountId: 'fd5a0477-1de3-48d5-909f-7744bf00a36b',
     siteId: '8c4e0298-8bf6-4a7d-b129-233bb506d1fb',
-    waitForTime: '2000'
+    waitForTime: '500'
   };
 
 
 ___NOTES___
 
-Created on 04/12/2026, 16:05:00
+Created on 07/12/2026, 12:07:10
 
 
