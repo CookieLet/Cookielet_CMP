@@ -15,6 +15,9 @@
 homepage: "https://www.cookielet.com"
 documentation: "https://www.cookielet.com/documentation"
 versions:
+  - sha: 84e1816c5b02aa8d8f702b1bbe006235cf9a1f05
+    changeNotes: updated wait for time and display name
+
   - sha: 5bc275aef1077377f01dff9be346d000cb5d9054
     changeNotes: updated the image and wait for time.
 
